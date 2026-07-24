@@ -1,0 +1,53 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:white;
+    color:#222;
+    transition:.5s;
+}
+
+.container{
+    text-align:center;
+}
+
+h1{
+    font-size:55px;
+    margin-bottom:30px;
+}
+
+button{
+    padding:15px 35px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+    background:#111;
+    color:white;
+    transition:.4s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* Dark Mode */
+
+.dark{
+    background:#111;
+    color:white;
+}
+
+.dark button{
+    background:white;
+    color:#111;
+}
+
